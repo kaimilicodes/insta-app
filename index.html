@@ -1,1 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body style="background:#000;color:#fff;font-family:sans-serif;text-align:center;padding-top:40vh">
+<p>Loading Instagram… <a style="color:#fff" href="https://www.instagram.com/">tap here if nothing happens</a></p>
+<script>
+  var tg = window.Telegram && window.Telegram.WebApp;
+  if (tg) { tg.ready(); tg.expand(); }
+  window.location.replace("https://www.instagram.com/");
+</script>
+</body>
+</html>
 
